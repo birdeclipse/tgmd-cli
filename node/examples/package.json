@@ -1,0 +1,15 @@
+{
+  "name": "tgmd-echo-bot",
+  "version": "0.1.0",
+  "description": "No-LLM Telegram bot that echoes user markdown back through the tgmd bridge. Demonstrates the bridge with only a Telegram bot token.",
+  "private": true,
+  "scripts": {
+    "start": "node echo-bot.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

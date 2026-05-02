@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tgmd-cli"
+version = "0.1.0"
+description = "telegramify-markdown CLI bridge for OpenClaw outbound hooks"
+requires-python = ">=3.10"
+dependencies = [
+    "telegramify-markdown>=0.5",
+]
+
+[project.optional-dependencies]
+mermaid = ["telegramify-markdown[mermaid]"]
+test = ["pytest>=7", "pytest-asyncio>=0.21"]
+
+[project.scripts]
+tgmd = "tgmd_cli.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
